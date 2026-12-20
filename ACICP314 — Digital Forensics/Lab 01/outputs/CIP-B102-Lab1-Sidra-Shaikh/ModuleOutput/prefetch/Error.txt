@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "mm_artifact_parser.py", line 249, in <module>
+  File "mm_artifact_parser.py", line 225, in main
+  File "mm_artifact_parser.py", line 167, in processPrefetch
+  File "prefetch.py", line 22, in parsePrefetch
+  File "Database.py", line 144, in CreateTable
+sqlite3.OperationalError: table prefetch_file_info already exists
+[PYI-32:ERROR] Failed to execute script 'mm_artifact_parser' due to unhandled exception!

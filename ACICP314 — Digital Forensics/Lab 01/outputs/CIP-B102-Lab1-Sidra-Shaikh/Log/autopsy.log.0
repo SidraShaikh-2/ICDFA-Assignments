@@ -1,0 +1,733 @@
+2026-12-20 14:57:27.9 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-12-20 14:57:28.844 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-12-20 14:57:28.858 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-12-20 14:57:28.859 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-12-20 14:57:28.864 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-12-20 14:57:36.727 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-12-20 14:57:38.492 org.sleuthkit.autopsy.imagegallery.PerCaseProperties getConfigSetting
+INFO: File did not exist. Created file [Image Gallery.properties]
+2026-12-20 14:57:39.075 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.49.1.0 loaded in native mode
+2026-12-20 14:57:39.435 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened CIP-B102-Lab1-Sidra-Shaikh (cip-b102-lab1-sidra-shaikh_20261220_145711) in G:\ICDFA\Assignments\ACICP314 - Digital Forensics\Lab 01\outputs\CIP-B102-Lab1-Sidra-Shaikh as the current case
+2026-12-20 14:57:40.558 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex <init>
+INFO: Created HexView instance: org.sleuthkit.autopsy.corecomponents.DataContentViewerHex[,0,0,0x0,invalid,layout=javax.swing.GroupLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=java.awt.Dimension[width=100,height=58]]
+2026-12-20 14:57:43.991 org.sleuthkit.autopsy.contentviewers.MediaFileViewer <init>
+INFO: Created MediaView instance: org.sleuthkit.autopsy.contentviewers.MediaFileViewer[,0,0,0x0,invalid,layout=java.awt.CardLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-12-20 14:57:48.983 org.sleuthkit.autopsy.contentviewers.FileViewer <init>
+INFO: Created ApplicationContentViewer instance: org.sleuthkit.autopsy.contentviewers.FileViewer[,0,0,0x0,invalid,layout=javax.swing.OverlayLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-12-20 14:57:49.999 org.sleuthkit.autopsy.corecomponents.DataContentTopComponent <init>
+INFO: Created DataContentTopComponent instance: org.sleuthkit.autopsy.corecomponents.DataContentTopComponent[Data Content,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=256,maximumSize=,minimumSize=,preferredSize=]
+2026-12-20 14:57:50.921 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-12-20 14:57:51.457 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.23.1
+2026-12-20 14:57:51.596 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.23.1
+2026-12-20 14:57:51.722 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.23.1
+2026-12-20 14:57:51.863 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.23.1
+2026-12-20 14:57:51.866 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.23.1
+2026-12-20 14:57:51.982 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.23.1
+2026-12-20 14:57:52.096 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.23.1
+2026-12-20 14:57:52.209 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.23.1
+2026-12-20 14:57:52.209 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.23.1
+2026-12-20 14:57:52.375 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.23.1
+2026-12-20 14:57:52.375 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.23.1
+2026-12-20 14:57:52.489 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-12-20 14:57:52.604 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.23.1
+2026-12-20 14:57:52.718 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.23.1
+2026-12-20 14:57:52.832 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.23.1
+2026-12-20 14:57:52.949 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.23.1
+2026-12-20 14:57:52.951 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.23.1
+2026-12-20 14:57:52.957 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.23.1
+2026-12-20 14:57:52.96 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.23.1
+2026-12-20 14:57:53.061 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-12-20 14:57:53.062 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.23.1
+2026-12-20 14:57:55.423 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient createSSLContext
+INFO: Creating custom SSL context
+2026-12-20 14:57:55.424 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getKeyManagers
+INFO: Using default algorithm to create trust store: SunX509
+2026-12-20 14:57:55.424 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getTrustManagers
+INFO: Using default algorithm to create trust store: PKIX
+2026-12-20 14:57:55.748 com.basistech.df.cybertriage.autopsy.incidentoptions.CTSettings getAppDataLocalDirectory
+INFO: Application Data Path: C:\Users\Lenovo\AppData\Local\cybertriage
+2026-12-20 14:57:56.814 org.sleuthkit.autopsy.casemodule.AddImageWizardSelectDspPanel getComponent
+WARNING: There was no properties file containing the last DataSourceProcessor used, Disk Image or VM will be selected as default selection
+2026-12-20 15:00:28.158 org.sleuthkit.autopsy.ingest.IngestMonitor$MonitorTimerAction logMonitoredRootDirectory
+INFO: Monitoring disk space of G:\
+2026-12-20 15:00:28.159 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 0 at 1797760828159
+2026-12-20 15:00:28.166 org.sleuthkit.autopsy.ingest.IngestPipelinesConfiguration getInstance
+INFO: Creating ingest module loader instance
+2026-12-20 15:00:28.564 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer loadConfigFile
+INFO: Load successful
+2026-12-20 15:00:30.014 org.sleuthkit.autopsy.modules.yara.YaraIngestModule startUp
+INFO: YARA ingest module: No rule set was selected for this ingest job.
+2026-12-20 15:00:30.777 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file streaming mode (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:31.151 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Data source received in streaming mode ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:31.161 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:31.205 org.sleuthkit.autopsy.recentactivity.RecentDocumentsByLnk getRecentDocuments
+INFO: Didn't find any recent files.
+2026-12-20 15:00:31.422 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.423 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.424 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.425 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.425 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.426 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.427 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:00:31.432 org.sleuthkit.autopsy.recentactivity.Firefox getHistory
+INFO: No FireFox history files found.
+2026-12-20 15:00:31.433 org.sleuthkit.autopsy.recentactivity.Firefox getBookmark
+INFO: Didn't find any firefox bookmark files.
+2026-12-20 15:00:31.434 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadPreVersion24
+INFO: Didn't find any pre-version-24.0 Firefox download files.
+2026-12-20 15:00:31.435 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadVersion24
+INFO: Didn't find any version-24.0 Firefox download files.
+2026-12-20 15:00:31.435 org.sleuthkit.autopsy.recentactivity.Firefox getCookie
+INFO: Didn't find any Firefox cookie files.
+2026-12-20 15:00:31.436 org.sleuthkit.autopsy.recentactivity.Firefox getFormsHistory
+INFO: No FireFox form history files found.
+2026-12-20 15:00:31.437 org.sleuthkit.autopsy.recentactivity.Firefox getAutofillProfiles
+INFO: Didn't find any Firefox Autofill Profiles files.
+2026-12-20 15:00:31.44 org.sleuthkit.autopsy.recentactivity.ExtractIE getBookmark
+INFO: Didn't find any IE bookmark files.
+2026-12-20 15:00:31.441 org.sleuthkit.autopsy.recentactivity.ExtractIE getCookie
+INFO: Didn't find any IE cookies files.
+2026-12-20 15:00:31.441 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco results path: C:\Users\Lenovo\AppData\Local\Temp\Autopsy\cip-b102-lab1-sidra-shaikh_20261220_145711\Temp\RecentActivity\IE_0\results
+2026-12-20 15:00:31.442 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco2 home: F:\Autopsy-4.23.1\autopsy\pasco2
+2026-12-20 15:00:31.444 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: No InternetExplorer history files found.
+2026-12-20 15:00:31.452 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:00:31.453 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Extracted 0 queries from the blackboard
+2026-12-20 15:00:31.457 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer process
+INFO: Search Engine stats: 
+Google : 0
+Yahoo : 0
+Twitter : 0
+LinkedIn : 0
+Facebook : 0
+Bing : 0
+Baidu : 0
+Sogou : 0
+Soso : 0
+Youdao : 0
+Yandex : 0
+Biglobe : 0
+Linkestan : 0
+Parseek : 0
+Parset : 0
+Amazon : 0
+DuckDuckGo : 0
+Youtube : 0
+Reddit : 0
+CCSearch : 0
+Swisscows : 0
+GIbiru : 0
+Wiki : 0
+Cutestat : 0
+Givewater : 0
+Ekoru : 0
+Ecosia : 0
+Slideshare : 0
+Wikipedia : 0
+Wiki : 0
+
+2026-12-20 15:00:31.458 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType extractDomainRoles
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:00:31.46 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType$RoleProcessor createArtifacts
+INFO: Didn't find any web accounts.
+2026-12-20 15:00:37.343 org.sleuthkit.autopsy.recentactivity.ExtractThumbcache process
+WARNING: Error finding thumbcache files
+2026-12-20 15:00:37.345 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:00:37.345 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Extracted 0 distinct messaging domain(s) from the blackboard.  Of the 0 artifact(s) with valid hosts, 0 url(s) contained messaging domain suffix.
+2026-12-20 15:00:37.346 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:37.348 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:41.897 AndroidIngestModule process
+INFO: running 22 analyzers
+2026-12-20 15:00:42.162 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:42.163 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:42.168 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:42.169 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:42.169 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Looking for virtual machine files in data source Ch01InChap01.dd
+2026-12-20 15:00:42.174 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: No virtual machine files found in data source Ch01InChap01.dd
+2026-12-20 15:00:42.176 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:42.176 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:42.194 org.sleuthkit.autopsy.modules.leappanalyzers.ALeappAnalyzerIngestModule process
+INFO: aLeapp: data source does not appear to be Android, skipping.
+2026-12-20 15:00:42.4 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:42.401 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:42.486 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:42.487 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:42.51 org.sleuthkit.autopsy.modules.leappanalyzers.ILeappAnalyzerIngestModule process
+INFO: iLeapp: data source does not appear to be iOS, skipping.
+2026-12-20 15:00:42.51 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:51.962 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:52.133 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:52.133 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd starting
+2026-12-20 15:00:52.139 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Total chunks = 45
+2026-12-20 15:00:52.14 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Starting hash calculation for Ch01InChap01.dd
+2026-12-20 15:00:52.272 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: a117773bcf1fc88ec0ab8e0a349fbbcb
+2026-12-20 15:00:52.273 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 6200453567102ec6100adfa91cdbf7b1003574f6
+2026-12-20 15:00:52.273 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 3ce8053e4f3d9c8ab98b3aadb2480685efb8e4980d34297b83bd5a09b1a7b122
+2026-12-20 15:00:52.301 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd finished
+2026-12-20 15:00:52.302 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:52.302 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 0)
+2026-12-20 15:00:52.326 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 0 completed at 1797760852326
+2026-12-20 15:08:58.016 org.sleuthkit.autopsy.actions.DeleteFileContentTagAction$1 doInBackground
+INFO: Removing tag Recovered Office Documents from confirmation.txt
+2026-12-20 15:10:15.073 org.sleuthkit.autopsy.actions.AddContentTagAction lambda$addTag$4
+SEVERE: Error tagging result
+org.sleuthkit.datamodel.TskCoreException: Error adding row to content_tags table (obj_id = 13, tag_name_id = 9)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (near "s": syntax error)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-20 15:10:48.324 org.sleuthkit.autopsy.actions.AddContentTagAction lambda$addTag$4
+SEVERE: Error tagging result
+org.sleuthkit.datamodel.TskCoreException: Error adding row to content_tags table (obj_id = 13, tag_name_id = 9)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (near "s": syntax error)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-20 15:15:44.812 org.sleuthkit.autopsy.actions.AddContentTagAction lambda$addTag$4
+SEVERE: Error tagging result
+org.sleuthkit.datamodel.TskCoreException: Error adding row to content_tags table (obj_id = 13, tag_name_id = 9)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (near "s": syntax error)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-20 15:18:56.916 org.sleuthkit.autopsy.actions.AddContentTagAction lambda$addTag$4
+SEVERE: Error tagging result
+org.sleuthkit.datamodel.TskCoreException: Error adding row to content_tags table (obj_id = 13, tag_name_id = 9)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (near "s": syntax error)
+	org.sleuthkit.datamodel.TaggingManager.addContentTag(TaggingManager.java:523)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:654)
+	org.sleuthkit.autopsy.casemodule.services.TagsManager.addContentTag(TagsManager.java:634)
+	org.sleuthkit.autopsy.actions.AddContentTagAction.lambda$addTag$4(AddContentTagAction.java:153)
+	java.base/java.lang.Thread.run(Thread.java:1583)
+2026-12-20 15:26:23.921 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-12-20 15:26:23.921 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.23.1
+2026-12-20 15:26:23.922 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.23.1
+2026-12-20 15:26:23.923 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.23.1
+2026-12-20 15:26:23.923 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.23.1
+2026-12-20 15:26:23.923 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.23.1
+2026-12-20 15:26:23.923 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-12-20 15:26:23.923 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.23.1
+2026-12-20 15:26:23.924 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.23.1
+2026-12-20 15:26:24.133 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-12-20 15:26:24.133 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.23.1
+2026-12-20 15:26:29.959 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 1 at 1797762389958
+2026-12-20 15:26:30.067 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer loadConfigFile
+INFO: Load successful
+2026-12-20 15:26:31.599 org.sleuthkit.autopsy.modules.yara.YaraIngestModule startUp
+INFO: YARA ingest module: No rule set was selected for this ingest job.
+2026-12-20 15:26:32.017 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file batch mode (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 1)
+2026-12-20 15:26:32.018 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:32.025 org.sleuthkit.autopsy.recentactivity.RecentDocumentsByLnk getRecentDocuments
+INFO: Didn't find any recent files.
+2026-12-20 15:26:32.176 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.178 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.18 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.181 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.182 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.182 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.183 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:26:32.185 org.sleuthkit.autopsy.recentactivity.Firefox getHistory
+INFO: No FireFox history files found.
+2026-12-20 15:26:32.188 org.sleuthkit.autopsy.recentactivity.Firefox getBookmark
+INFO: Didn't find any firefox bookmark files.
+2026-12-20 15:26:32.189 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadPreVersion24
+INFO: Didn't find any pre-version-24.0 Firefox download files.
+2026-12-20 15:26:32.192 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadVersion24
+INFO: Didn't find any version-24.0 Firefox download files.
+2026-12-20 15:26:32.193 org.sleuthkit.autopsy.recentactivity.Firefox getCookie
+INFO: Didn't find any Firefox cookie files.
+2026-12-20 15:26:32.194 org.sleuthkit.autopsy.recentactivity.Firefox getFormsHistory
+INFO: No FireFox form history files found.
+2026-12-20 15:26:32.195 org.sleuthkit.autopsy.recentactivity.Firefox getAutofillProfiles
+INFO: Didn't find any Firefox Autofill Profiles files.
+2026-12-20 15:26:32.197 org.sleuthkit.autopsy.recentactivity.ExtractIE getBookmark
+INFO: Didn't find any IE bookmark files.
+2026-12-20 15:26:32.198 org.sleuthkit.autopsy.recentactivity.ExtractIE getCookie
+INFO: Didn't find any IE cookies files.
+2026-12-20 15:26:32.198 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco results path: C:\Users\Lenovo\AppData\Local\Temp\Autopsy\cip-b102-lab1-sidra-shaikh_20261220_145711\Temp\RecentActivity\IE_1\results
+2026-12-20 15:26:32.199 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco2 home: F:\Autopsy-4.23.1\autopsy\pasco2
+2026-12-20 15:26:32.201 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: No InternetExplorer history files found.
+2026-12-20 15:26:32.207 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:26:32.207 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Extracted 0 queries from the blackboard
+2026-12-20 15:26:32.207 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer process
+INFO: Search Engine stats: 
+Google : 0
+Yahoo : 0
+Twitter : 0
+LinkedIn : 0
+Facebook : 0
+Bing : 0
+Baidu : 0
+Sogou : 0
+Soso : 0
+Youdao : 0
+Yandex : 0
+Biglobe : 0
+Linkestan : 0
+Parseek : 0
+Parset : 0
+Amazon : 0
+DuckDuckGo : 0
+Youtube : 0
+Reddit : 0
+CCSearch : 0
+Swisscows : 0
+GIbiru : 0
+Wiki : 0
+Cutestat : 0
+Givewater : 0
+Ekoru : 0
+Ecosia : 0
+Slideshare : 0
+Wikipedia : 0
+Wiki : 0
+
+2026-12-20 15:26:32.208 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType extractDomainRoles
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:26:32.208 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType$RoleProcessor createArtifacts
+INFO: Didn't find any web accounts.
+2026-12-20 15:26:35.738 org.sleuthkit.autopsy.recentactivity.ExtractThumbcache process
+WARNING: Error finding thumbcache files
+2026-12-20 15:26:35.739 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:26:35.739 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Extracted 0 distinct messaging domain(s) from the blackboard.  Of the 0 artifact(s) with valid hosts, 0 url(s) contained messaging domain suffix.
+2026-12-20 15:26:35.74 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.74 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.794 AndroidIngestModule process
+INFO: running 22 analyzers
+2026-12-20 15:26:35.817 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.818 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.82 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.82 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.821 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Looking for virtual machine files in data source Ch01InChap01.dd
+2026-12-20 15:26:35.822 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: No virtual machine files found in data source Ch01InChap01.dd
+2026-12-20 15:26:35.823 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.823 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.825 org.sleuthkit.autopsy.modules.leappanalyzers.ALeappAnalyzerIngestModule process
+INFO: aLeapp: data source does not appear to be Android, skipping.
+2026-12-20 15:26:35.825 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.826 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.828 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.829 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.833 org.sleuthkit.autopsy.modules.leappanalyzers.ILeappAnalyzerIngestModule process
+INFO: iLeapp: data source does not appear to be iOS, skipping.
+2026-12-20 15:26:35.834 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.835 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 1)
+2026-12-20 15:26:35.893 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 1)
+2026-12-20 15:26:35.893 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd starting
+2026-12-20 15:26:35.893 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Total chunks = 45
+2026-12-20 15:26:35.893 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Starting hash verification of Ch01InChap01.dd
+2026-12-20 15:26:35.935 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: a117773bcf1fc88ec0ab8e0a349fbbcb
+2026-12-20 15:26:35.936 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 6200453567102ec6100adfa91cdbf7b1003574f6
+2026-12-20 15:26:35.936 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 3ce8053e4f3d9c8ab98b3aadb2480685efb8e4980d34297b83bd5a09b1a7b122
+2026-12-20 15:26:35.936 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd finished
+2026-12-20 15:26:35.937 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 1)
+2026-12-20 15:26:35.937 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 1)
+2026-12-20 15:26:35.96 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 1 completed at 1797762395960
+2026-12-20 15:26:53.414 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-12-20 15:26:53.414 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.23.1
+2026-12-20 15:26:53.415 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.23.1
+2026-12-20 15:26:53.416 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.23.1
+2026-12-20 15:26:53.417 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.23.1
+2026-12-20 15:26:53.417 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.23.1
+2026-12-20 15:26:53.514 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-12-20 15:26:53.515 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.23.1
+2026-12-20 15:27:34.68 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 2 at 1797762454680
+2026-12-20 15:27:34.721 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer loadConfigFile
+INFO: Load successful
+2026-12-20 15:27:39.245 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-12-20 15:27:39.496 org.sleuthkit.autopsy.modules.yara.YaraIngestModule startUp
+INFO: YARA ingest module: No rule set was selected for this ingest job.
+2026-12-20 15:27:39.927 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file batch mode (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 2)
+2026-12-20 15:27:39.927 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:39.933 org.sleuthkit.autopsy.recentactivity.RecentDocumentsByLnk getRecentDocuments
+INFO: Didn't find any recent files.
+2026-12-20 15:27:40.009 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.01 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.011 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.011 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.012 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.012 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.013 org.sleuthkit.autopsy.recentactivity.Chromium getProfiles
+INFO: Could not find any allocated Chrome Local State files.
+2026-12-20 15:27:40.014 org.sleuthkit.autopsy.recentactivity.Firefox getHistory
+INFO: No FireFox history files found.
+2026-12-20 15:27:40.015 org.sleuthkit.autopsy.recentactivity.Firefox getBookmark
+INFO: Didn't find any firefox bookmark files.
+2026-12-20 15:27:40.016 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadPreVersion24
+INFO: Didn't find any pre-version-24.0 Firefox download files.
+2026-12-20 15:27:40.017 org.sleuthkit.autopsy.recentactivity.Firefox getDownloadVersion24
+INFO: Didn't find any version-24.0 Firefox download files.
+2026-12-20 15:27:40.018 org.sleuthkit.autopsy.recentactivity.Firefox getCookie
+INFO: Didn't find any Firefox cookie files.
+2026-12-20 15:27:40.018 org.sleuthkit.autopsy.recentactivity.Firefox getFormsHistory
+INFO: No FireFox form history files found.
+2026-12-20 15:27:40.02 org.sleuthkit.autopsy.recentactivity.Firefox getAutofillProfiles
+INFO: Didn't find any Firefox Autofill Profiles files.
+2026-12-20 15:27:40.021 org.sleuthkit.autopsy.recentactivity.ExtractIE getBookmark
+INFO: Didn't find any IE bookmark files.
+2026-12-20 15:27:40.022 org.sleuthkit.autopsy.recentactivity.ExtractIE getCookie
+INFO: Didn't find any IE cookies files.
+2026-12-20 15:27:40.022 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco results path: C:\Users\Lenovo\AppData\Local\Temp\Autopsy\cip-b102-lab1-sidra-shaikh_20261220_145711\Temp\RecentActivity\IE_2\results
+2026-12-20 15:27:40.023 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: Pasco2 home: F:\Autopsy-4.23.1\autopsy\pasco2
+2026-12-20 15:27:40.024 org.sleuthkit.autopsy.recentactivity.ExtractIE getHistory
+INFO: No InternetExplorer history files found.
+2026-12-20 15:27:40.028 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:27:40.028 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer findSearchQueries
+INFO: Extracted 0 queries from the blackboard
+2026-12-20 15:27:40.028 org.sleuthkit.autopsy.recentactivity.SearchEngineURLQueryAnalyzer process
+INFO: Search Engine stats: 
+Google : 0
+Yahoo : 0
+Twitter : 0
+LinkedIn : 0
+Facebook : 0
+Bing : 0
+Baidu : 0
+Sogou : 0
+Soso : 0
+Youdao : 0
+Yandex : 0
+Biglobe : 0
+Linkestan : 0
+Parseek : 0
+Parset : 0
+Amazon : 0
+DuckDuckGo : 0
+Youtube : 0
+Reddit : 0
+CCSearch : 0
+Swisscows : 0
+GIbiru : 0
+Wiki : 0
+Cutestat : 0
+Givewater : 0
+Ekoru : 0
+Ecosia : 0
+Slideshare : 0
+Wikipedia : 0
+Wiki : 0
+
+2026-12-20 15:27:40.029 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType extractDomainRoles
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:27:40.029 org.sleuthkit.autopsy.recentactivity.ExtractWebAccountType$RoleProcessor createArtifacts
+INFO: Didn't find any web accounts.
+2026-12-20 15:27:44.638 org.sleuthkit.autopsy.recentactivity.ExtractThumbcache process
+WARNING: Error finding thumbcache files
+2026-12-20 15:27:44.638 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Processing 0 blackboard artifacts.
+2026-12-20 15:27:44.639 org.sleuthkit.autopsy.recentactivity.DomainCategoryRunner findDomainTypes
+INFO: Extracted 0 distinct messaging domain(s) from the blackboard.  Of the 0 artifact(s) with valid hosts, 0 url(s) contained messaging domain suffix.
+2026-12-20 15:27:44.639 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Recent Activity analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.64 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.644 AndroidIngestModule process
+INFO: running 22 analyzers
+2026-12-20 15:27:44.668 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.669 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.67 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Encryption Detection analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.671 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.671 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: Looking for virtual machine files in data source Ch01InChap01.dd
+2026-12-20 15:27:44.673 org.sleuthkit.autopsy.modules.vmextractor.VMExtractorIngestModule process
+INFO: No virtual machine files found in data source Ch01InChap01.dd
+2026-12-20 15:27:44.673 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Virtual Machine Extractor analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.673 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.676 org.sleuthkit.autopsy.modules.leappanalyzers.ALeappAnalyzerIngestModule process
+INFO: aLeapp: data source does not appear to be Android, skipping.
+2026-12-20 15:27:44.677 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Android Analyzer (aLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.677 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.679 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: DJI Drone Analyzer analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:44.679 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:44.682 org.sleuthkit.autopsy.modules.leappanalyzers.ILeappAnalyzerIngestModule process
+INFO: iLeapp: data source does not appear to be iOS, skipping.
+2026-12-20 15:27:44.683 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: iOS Analyzer (iLEAPP) analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:45.981 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 2)
+2026-12-20 15:27:45.995 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 0 shutting down
+2026-12-20 15:27:46.009 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Keyword search ingest module instance 1 shutting down
+2026-12-20 15:27:48.414 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed files count: 29
+2026-12-20 15:27:48.42 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule shutDown
+INFO: Indexed file chunks count: 29
+2026-12-20 15:27:48.42 org.sleuthkit.autopsy.keywordsearch.KeywordSearchIngestModule postIndexSummary
+INFO: Keyword Indexing Completed: <table border=0><tr><td>Files with known types</td><td>12</td></tr><tr><td>Files with general strings extracted</td><td>6</td></tr><tr><td>Metadata only was indexed</td><td>0</td></tr><tr><td>Error (indexer)</td><td>0</td></tr><tr><td>Error (text extraction)</td><td>0</td></tr><tr><td>Error (I/O)</td><td>0</td></tr></table>
+2026-12-20 15:27:48.437 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 2)
+2026-12-20 15:27:48.438 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd starting
+2026-12-20 15:27:48.438 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Total chunks = 45
+2026-12-20 15:27:48.438 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Starting hash verification of Ch01InChap01.dd
+2026-12-20 15:27:48.465 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: a117773bcf1fc88ec0ab8e0a349fbbcb
+2026-12-20 15:27:48.465 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 6200453567102ec6100adfa91cdbf7b1003574f6
+2026-12-20 15:27:48.465 org.sleuthkit.autopsy.modules.dataSourceIntegrity.DataSourceIntegrityIngestModule process
+INFO: Hash calculated from Ch01InChap01.dd: 3ce8053e4f3d9c8ab98b3aadb2480685efb8e4980d34297b83bd5a09b1a7b122
+2026-12-20 15:27:48.465 org.sleuthkit.autopsy.ingest.DataSourceIngestPipeline$DataSourcePipelineModule process
+INFO: Data Source Integrity analysis of Ch01InChap01.dd finished
+2026-12-20 15:27:48.466 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 2)
+2026-12-20 15:27:48.466 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = Ch01InChap01.dd, data source object ID = 1, job ID = 2)
+2026-12-20 15:27:48.494 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 2 completed at 1797762468494
+2026-12-20 15:29:50.334 org.sleuthkit.autopsy.report.ReportBranding getReportTitle
+INFO: Using default report branding for report title
+2026-12-20 15:30:30.464 org.sleuthkit.autopsy.report.ReportBranding getReportFooter
+INFO: Using default report branding for report footer
+2026-12-20 15:30:30.832 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Data Source Usage
+2026-12-20 15:30:30.834 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+WARNING: useDataTypeIcon: unhandled artifact type = Data Source Usage
+2026-12-20 15:30:30.85 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Keyword Hits
+2026-12-20 15:30:30.852 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Metadata
+2026-12-20 15:30:30.867 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Files
+2026-12-20 15:30:30.884 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Images
+2026-12-20 15:30:30.901 org.sleuthkit.autopsy.report.modules.html.HTMLReport useDataTypeIcon
+INFO: useDataTypeIcon: dataType = Tagged Results
