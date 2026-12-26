@@ -1,0 +1,59 @@
+﻿Created By Exterro® FTK® Imager 8.3.1.6 
+
+Case Information: 
+Case Number: ACICP314-USB-01
+Evidence Number: USB-01
+Unique description: Sony USB SIDRA (H:) serial 7B2211110265002650
+Examiner: Sidra Shaikh
+Notes: C11/26/ACIS/17349
+Encrypted Password : N/A
+
+Computer Name: DESKTOP-L40HE75
+Windows Edition: Windows 10 Pro
+Windows Version: Microsoft Windows 6.3.19045.6466
+OS build: 6.3.19045
+Processor: Intel(R) Core(TM) i3-7020U CPU @ 2.30GHz
+Installed RAM: 12 GB
+
+--------------------------------------------------------------
+
+Information for G:\ICDFA\Assignments\ACICP314 - Digital Forensics\USB Lab 03\image\sidra_shaikh_usb:
+
+Physical Evidentiary Item (Source) Information:
+  [Device Info]
+    Source Type: Physical
+  [Drive Geometry]
+    Cylinders: 492
+    Tracks per Cylinder: 255
+    Sectors per Track: 63
+    Bytes per Sector: 512
+    Sector Count: 7,907,328
+  [Physical Drive Information]
+    Drive Model: Sony Storage Media USB Device
+    Drive Serial Number: 7B2211110265002650
+    Drive Interface Type: USB
+    Removable drive: True
+    Source data size: 3861 MB
+    Sector count:    7907328
+  [Computed Hashes]
+    MD5 Hash:    df99f998ce7e7782df1be539c7406a60
+    SHA1 Hash:   d536b267d3366cd3cc32855bb7d256e2006d6f08
+
+Verification Definitions:
+  Computed hash: The hash calculated of the source media during the creation or verify process
+  Stored verification hash: The hash calculated during image acquisition and stored inside the image
+  Report hash: The hash calculated during image acquisition and stored in the image summary report
+
+Image Information:
+  Acquisition started:   Sat Dec 26 23:29:02 2026 (2026-12-26T18:29:02Z)
+  Acquisition finished:  Sat Dec 26 23:32:47 2026 (2026-12-26T18:32:47Z)
+  Segment list:
+    G:\ICDFA\Assignments\ACICP314 - Digital Forensics\USB Lab 03\image\sidra_shaikh_usb.001
+
+Image Verification Results:
+  Verification started:  Sat Dec 26 23:32:48 2026 (2026-12-26T18:32:48Z)
+  Verification finished: Sat Dec 26 23:32:58 2026 (2026-12-26T18:32:58Z)
+  MD5 - Computed hash:             df99f998ce7e7782df1be539c7406a60 : verified
+  MD5 - Report hash:               df99f998ce7e7782df1be539c7406a60 : verified
+  SHA1 - Computed hash:            d536b267d3366cd3cc32855bb7d256e2006d6f08 : verified
+  SHA1 - Report hash:              d536b267d3366cd3cc32855bb7d256e2006d6f08 : verified
